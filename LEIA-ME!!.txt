@@ -1,0 +1,1 @@
+Criar a pasta "img" para que as imagens cadastradas sejam salva!!
